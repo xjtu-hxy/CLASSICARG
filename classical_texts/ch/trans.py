@@ -1,0 +1,1 @@
+with open("/home/UserLangYan/huangxiaoyong/CT-MACAF/code_ACL/classical_texts/ch/道德经.txt", 'r', encoding="") as f:
